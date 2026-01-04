@@ -1,0 +1,20 @@
+Hệ thống quản lý đăng ký môn học đại học
+
+Các thực tế chính và thuộc tính
++ Sinh Viên:
+- Thuộc tính: mã sinh viên, họ tên, ngày sinh, email, giới tính, khoa
++ Môn học:
+- Thuộc tính: Mã môn,Tên môn,Số tín chỉ,khoa phụ trách 
++ Giảng Viên:
+- Thuộc tính: Mã giảng viên, họ tên, học vị, email, khoa
++ Lớp Học Phần:
+- Thuộc tính: Mã lớp học phần, học kì , năm học , phòng học 
++ Đăng kí:
+- Thuộc tính: mã lớp học phần, mã sinh viên
+
+Xác định mối quan hệ giữa các thực thể 
+Môn Học - Lớp Học Phần: một môn học có thể có nhiều lớp học phần , một lớp học phần chỉ có môn học (1-n)
+Giảng Viên - Lớp Học Phần: một giảng viên có thể có thể chủ nhiệm nhiều lớp (1-n)
+Sinh Viên - Lớp Học Phần: 1 sinh viên có thể đăng ký nhiều lớp học phần, và 1 lớp học phần có nhiều sinh viên(n-n)
+
+
